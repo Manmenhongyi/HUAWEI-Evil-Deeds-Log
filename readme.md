@@ -1,6 +1,6 @@
 # HUAWEI-Evil-Deeds-Log
 华为和华为脑残粉的作恶记录备份，历史不应被忘记
-（部分事件记录来自https://evil-huawei.github.io/evil-huawei/，感谢）
+（部分事件记录来自https://evil-huawei.github.io/evil-huawei/ ，感谢）
 
 抄袭思科交换机（连文档都雷同）；
 抄袭阿里Qwen大模型；
